@@ -8,3 +8,6 @@
 
 # [Week 3 - 🌀 ](https://github.com/Jason2426/pleasurable-ui/wiki/S11%E2%80%90W3%E2%80%902024)
 > Korte samengevat wat ik deze week heb gedaan
+
+***
+
