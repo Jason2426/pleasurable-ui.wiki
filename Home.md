@@ -12,7 +12,7 @@
 
 ***
 
-## [Bronnen 🔗]()
+## [Bronnen 🔗](https://github.com/Jason2426/pleasurable-ui/wiki/Bronnen-%F0%9F%94%97)
 > Gekregen en zelf ondervonden documentatie en handige bronnen over Code & Design. 
 
 
