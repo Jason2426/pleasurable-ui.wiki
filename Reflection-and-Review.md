@@ -6,4 +6,4 @@ Ik ben erg blij dat ik met Jesse en Christopher in het team heb mogen zitten wan
 
 Zelf had ik graag iets meer code willen schrijven maar op het design aspect ben ik vele malen beter geworden en vooral in het uitleggen van mijn ontwerp processen. Doordat ik wat meer bezig was met het design zijn we ook tot dit redesign gekomen en daar ben ik wel blij mee en gelukkig de opdrachtgevers ook maar het had en kan altijd nog beter. De volgende sprint zal ik weer wat meer aandacht proberen te besteden aan het schrijven van complexere code zoals server sided en client sided code. 
 
-Daarnaast heb ik de feedback van het vorige assessment onbewust gevolgd door veel meer op school te zijn soms wel tot vier of vijf uur en tussendoor mensen te helpen uit mijn squad bijvoorbeeld met simpele html of css oplossingen.  
+Daarnaast heb ik de feedback van het vorige assessment onbewust gevolgd door veel meer op school te zijn soms wel tot vier of vijf uur en tussendoor mensen te helpen uit mijn squad bijvoorbeeld met simpele HTML of CSS oplossingen.  
