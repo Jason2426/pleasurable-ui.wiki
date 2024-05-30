@@ -1,5 +1,9 @@
-## [Review - Iteration 1](https://github.com/christoph3r3w/pleasurable-ui/wiki/Weekly-Reviews#17-mei---iteration-1)
+## [Review - Week 1 - 3](https://github.com/christoph3r3w/pleasurable-ui/wiki/Weekly-Reviews#17-mei---iteration-1)
 
-## [Review - Iteration 2](https://github.com/christoph3r3w/pleasurable-ui/wiki/Weekly-Reviews#17-mei---iteration-1)
+Alle drie de weken gingen erg goed, we hebben vanaf het begin een goede planning gemaakt en we zijn daarna gestructureerd te werk gegaan door ook veel te itereren en kritisch te zijn op wat nou wel goed ging en wat niet. We hadden heel graag nog een vettere website willen maken maar we moesten realistisch blijven ivm tijdsverband, maar voor deze sprint hebben we zeker iets heel moois kunnen maken en vindt ik dat we trots kunnen zijn. De communicatie was erg duidelijk, issues van ons projectboard werden tijdig afgerond, het werken in feature branches en het mergen ging erg soepel waardoor het voelde alsof we al eerder samen hadden gewerkt. 
 
-## [Review - Iteration 3](https://github.com/christoph3r3w/pleasurable-ui/wiki/Weekly-Reviews#17-mei---iteration-1)
+Ik ben erg blij dat ik met Jesse en Christopher in het team heb mogen zitten want ik heb super veel van ze geleerd en hopelijk zij ook van mij. Ze zijn beide super goed in code schrijven (vooral CSS en JS) en dat was iets waar ik graag veel beter in wilde worden. Ik heb kunnen meekijken hoe ze dat doen en dus gezien hoe ze bepaalde oplossingen bedenken voor code en werken met code (partials bvb). 
+
+Zelf had ik graag iets meer code willen schrijven maar op het design aspect ben ik vele malen beter geworden en vooral in het uitleggen van mijn ontwerp processen. Doordat ik wat meer bezig was met het design zijn we ook tot dit redesign gekomen en daar ben ik wel blij mee en gelukkig de opdrachtgevers ook maar het had en kan altijd nog beter. De volgende sprint zal ik weer wat meer aandacht proberen te besteden aan het code schrijven. 
+
+Daarnaast heb ik de feedback van het vorige assessment onbewust gevolgd door veel meer op school te zijn soms wel tot vier of vijf uur en tussendoor mensen te helpen uit mijn squad bijvoorbeeld met simpele html of css oplossingen.  
