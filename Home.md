@@ -2,10 +2,10 @@
 > Lees hier onder andere de start van het teamproject, teamverdeling, afspraken en meer. 
 
 # [Week 2 - 🌀 ](https://github.com/Jason2426/pleasurable-ui/wiki/S11%E2%80%90W2%E2%80%902024)
-> Korte samengevat wat ik deze week heb gedaan
+> Bouwen en ontwerpen van bepaalde sections voor de website.
 
 # [Week 3 - 🌀 ](https://github.com/Jason2426/pleasurable-ui/wiki/S11%E2%80%90W3%E2%80%902024)
-> Korte samengevat wat ik deze week heb gedaan
+> Bouwen van dark mode, laatste fixes, wrap up en reflectie.
 
 # [R&R 💭](https://github.com/Jason2426/pleasurable-ui/wiki/Reflection-and-Review)
 > Reflection & Review voor elke week in deze sprint.
