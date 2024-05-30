@@ -1,5 +1,5 @@
 # [Week 1 - 🌀 ](https://github.com/Jason2426/pleasurable-ui/wiki/S11%E2%80%90W1%E2%80%902024)
-> Korte samengevat wat ik deze week heb gedaan
+> Lees hier onder andere de start van het teamproject, teamverdeling, afspraken en meer. 
 
 # [Week 2 - 🌀 ](https://github.com/Jason2426/pleasurable-ui/wiki/S11%E2%80%90W2%E2%80%902024)
 > Korte samengevat wat ik deze week heb gedaan
